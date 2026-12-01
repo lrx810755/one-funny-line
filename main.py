@@ -8,6 +8,7 @@ from pathlib import Path
 
 # One short funny line, a single joke that stands on its own.
 # One line, 103 characters, within the 1-200 character limit.
+# Entry is 103 chars of a 200-char limit; entry.txt has no trailing newline.
 WORD = "I asked my smart speaker for motivation and it played the sound of my gym membership cancelling itself."
 
 
